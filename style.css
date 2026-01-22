@@ -1,0 +1,115 @@
+ .h-nav{
+            height: 100px;
+        }
+    .img{
+        margin-left: 170px;
+        margin-top: 80px;
+height: 150px;
+width: 150px;
+    }
+    .txt{
+       display: flex;
+       justify-content: end;
+    }
+    .txt1{
+        display: flex;
+        justify-content: center;
+        margin-top: 70px;
+    }
+ 
+    .hero{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    text-align: center;
+    }
+
+    .slider{
+        margin-top: 50px;
+        height: 500x;
+        width: 1000px;
+        
+    }
+    .hero-section{
+        display: flex;
+
+    }
+
+    #pics{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+    }
+
+    /* Default navbar size */
+.navbar {
+  padding: 6px 16px;
+}
+
+.navbar-brand img {
+  height: 55px;
+  width: 55px;
+}
+
+.nav-link {
+  font-size: 14px;
+  padding: 6px 10px;
+}
+
+@media (max-width: 576px) {
+  .navbar {
+    padding: 4px 10px;
+  }
+
+  .navbar-brand img {
+    height: 40px;
+    width: 40px;
+  }
+
+  .nav-link {
+    font-size: 12px;
+    padding: 4px 6px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .navbar-brand img {
+    height: 45px;
+    width: 45px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+  }
+}
+
+
+@media (min-width: 992px) {
+  .navbar {
+    padding: 8px 24px;
+  }
+
+  .nav-link {
+    font-size: 15px;
+  }
+
+  .navbar-brand img {
+    height: 60px;
+    width: 60px;
+  }
+}
+
+.dropdown-menu {
+  font-size: 13px;
+  padding: 6px 0;
+}
+
+.dropdown-item {
+  padding: 6px 14px;
+}
+
+.navbar {
+  min-height: 50px;
+}
